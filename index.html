@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healing our 517 - message to apologise</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Global Styles */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Dancing Script', cursive;
+            background: linear-gradient(135deg, #000000, #8b0000); /* Dark black to red gradient */
+            color: #fff;
+            overflow-x: hidden;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            max-width: 1200px;
+            width: 90%;
+            padding: 40px;
+            border: 3px solid #ff69b4; /* Pink professional border */
+            border-radius: 20px;
+            box-shadow: 0 0 20px rgba(255, 105, 180, 0.5); /* Glowing pink shadow */
+            background: rgba(0, 0, 0, 0.7); /* Semi-transparent overlay for readability */
+            position: relative;
+        }
+
+        /* Scribbly Lines (Decorative SVGs) */
+        .scribble {
+            position: absolute;
+            opacity: 0.3;
+            pointer-events: none;
+        }
+        .scribble1 { top: 10%; left: 10%; width: 100px; }
+        .scribble2 { top: 20%; right: 15%; width: 80px; transform: rotate(45deg); }
+        .scribble3 { bottom: 15%; left: 20%; width: 120px; }
+
+        /* Title */
+        .title {
+            text-align: center;
+            font-size: 4em;
+            color: #ff69b4; /* Pink */
+            text-shadow: 0 0 10px rgba(255, 105, 180, 0.8);
+            margin-bottom: 20px;
+            overflow: hidden;
+            white-space: nowrap;
+            border-right: 3px solid #ff69b4;
+            animation: typewriter 3s steps(12, end), glow 2s infinite alternate;
+        }
+
+        @keyframes typewriter {
+            from { width: 0; }
+            to { width: 100%; }
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 10px rgba(255, 105, 180, 0.8); }
+            to { text-shadow: 0 0 20px rgba(255, 105, 180, 1); }
+        }
+
+        /* Anniversary Message */
+        .message {
+            text-align: center;
+            font-size: 1.5em;
+            margin-bottom: 40px;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        /* Memory Buttons */
+        .memory-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .memory-btn {
+            background: linear-gradient(45deg, #ff69b4, #ff1493); /* Pink gradient */
+            border: 2px solid #fff;
+            border-radius: 15px;
+            padding: 15px 30px;
+            font-size: 1.5em;
+            color: #000;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .memory-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 12px rgba(255, 105, 180, 0.8);
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .title { font-size: 2.5em; }
+            .message { font-size: 1.2em; }
+            .memory-btn { font-size: 1.2em; padding: 10px 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Decorative Scribbles -->
+        <svg class="scribble scribble1" viewBox="0 0 100 50">
+            <path d="M10 20 Q30 10 50 20 T90 20" stroke="#ff69b4" stroke-width="2" fill="none"/>
+        </svg>
+        <svg class="scribble scribble2" viewBox="0 0 80 40">
+            <path d="M5 15 Q25 5 45 15 T75 15" stroke="#ff69b4" stroke-width="2" fill="none"/>
+        </svg>
+        <svg class="scribble scribble3" viewBox="0 0 120 60">
+            <path d="M10 30 Q40 10 70 30 T110 30" stroke="#ff69b4" stroke-width="2" fill="none"/>
+        </svg>
+
+        <h1 class="title">Healing our 517</h1>
+        <p class="message"> Just to let you know how much i am interested in you and this bond of ours</p>
+
+        <div class="memory-buttons">
+            <a href="memory1.html" class="memory-btn"> A Big Sorry </a>
+            <a href="memory2.html" class="memory-btn">Jelousy: A Blessing in Disguse</a>
+            <a href="memory3.html" class="memory-btn">Instagram: The Curse</a>
+            <a href="memory4.html" class="memory-btn">Fixing What Is Broken </a>
+        </div>
+    </div>
+</body>
+</html>
